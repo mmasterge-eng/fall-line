@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title id="version-title">Fall Line</title>
+  <meta name="description" content="Unofficial study aid for ski instructor certification, levels 1 through Alpine Trainer.">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f3f5f1">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0f1c19">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Fall Line">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <div id="update" class="update" hidden>A new version is ready. <button id="update-btn">Reload</button></div>
+  <main id="main" class="wrap"></main>
+  <nav id="tabs" class="tabs" aria-label="Main">
+    <a href="#/home" data-tab="home">Home</a>
+    <a href="#/cards" data-tab="cards">Cards</a>
+    <a href="#/quiz" data-tab="quiz">Quiz</a>
+    <a href="#/teach" data-tab="teach">Teach</a>
+    <a href="#/plan" data-tab="plan">Plan</a>
+  </nav>
+  <noscript>Fall Line needs JavaScript to run.</noscript>
+  <script src="js/logic.js"></script>
+  <script src="content/levels.js"></script>
+  <script src="content/level2.js"></script>
+  <script src="content/other-levels.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
